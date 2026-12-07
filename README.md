@@ -13,6 +13,9 @@ A distributor has more pallets ready than a refrigerated truck can carry. Each p
 Only the weight limit is used, one vehicle at a time, no route planning. Data are generated, not real.
 
 
+## Application->
+Desktop application in Python 3 with matplotlib(plots) and pytest. The algorithms are plain functions and do not depend on the interface("src/app.py").
+
 
 ## Data->
 JSON instance: {"name", "capacity", "items": [{"id", "weight", "value"}]}
@@ -52,3 +55,13 @@ Weights are integers (kg), the decision is repeated daily, and an exact answer i
 
 "tests/test_cost.py" 
 Checks the hand-calculated case
+
+## Tests -> 
+"python -m pytest" running:
+- "test_cost.py": cost function and feasibility against hand-calculated values
+- "test_algorithms.py". known answer, edge cases and greedy not stopping at the first misfit
+- "test_against_brute_force.py": 100 random instances compared with brute force
+
+## Results on small instances->
+- Dynamic programming: matched brute force in 100/100 random small instances as expected for an exact algorithm.
+- Greedy: always returned a feasible solution and found the optimum in 57/100 random small instances, with an average gap of 1.92% to the optimum ("python -m src.compare_small").
