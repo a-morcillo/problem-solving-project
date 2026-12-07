@@ -1,0 +1,46 @@
+{
+  "name": "knapsack-n8-s42",
+  "capacity": 33,
+  "items": [
+    {
+      "id": 0,
+      "weight": 4,
+      "value": 6
+    },
+    {
+      "id": 1,
+      "weight": 9,
+      "value": 25
+    },
+    {
+      "id": 2,
+      "weight": 8,
+      "value": 17
+    },
+    {
+      "id": 3,
+      "weight": 4,
+      "value": 48
+    },
+    {
+      "id": 4,
+      "weight": 18,
+      "value": 24
+    },
+    {
+      "id": 5,
+      "weight": 19,
+      "value": 47
+    },
+    {
+      "id": 6,
+      "weight": 2,
+      "value": 4
+    },
+    {
+      "id": 7,
+      "weight": 3,
+      "value": 17
+    }
+  ]
+}
